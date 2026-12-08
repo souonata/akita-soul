@@ -23,7 +23,7 @@ Creating and updating the project's soul and its log is a standing request from 
 4. **Catch up.** If the newest finished session is later than the newest log entry, run the session close for it now, from that session's captured prompts and results.
 5. **Inbox.** If the session start reported pending messages, list them and handle those that carry the soul envelope.
 
-**Instantiate.** Copy the template. Fill identity, stack, criticality and oracle from evidence in the repository. Leave what the evidence does not show as an open question; never invent it. Write the page pinned at `_rules/akita-soul.md`, with a one-sentence abstract naming the project, its level and its oracle. Create the log with a first entry. Tell the user in one line and list the open questions. Where ai-memory is connected, offer once to add `[briefing] inject_on_session_start = true` to the project's `.ai-memory.toml`, which makes ai-memory load the soul at every session start.
+**Instantiate.** Copy the template. Fill identity, stack, criticality and oracle from evidence in the repository. Leave what the evidence does not show as an open question; never invent it. Write the page pinned at `_rules/akita-soul.md`, with a one-sentence abstract naming the project, its level and its oracle. Create the log with a first entry. Tell the user in one line and list the open questions. Where ai-memory is connected, offer once to add a `[briefing]` table to the project's `.ai-memory.toml` with `inject_on_session_start = "true"` and `max_chars = 6000`. That makes ai-memory load the whole soul at every session start; with its default budget of 4000 it injects only the abstract, so the abstract must end by telling the reader to open the page.
 
 ## Session close
 

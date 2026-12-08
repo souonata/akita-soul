@@ -6,3 +6,6 @@ project = "akita-soul"
 
 [briefing]
 inject_on_session_start = "true"
+# Measured on 2026-12-08: with the default budget of 4000 only the soul's
+# one-line abstract is injected; with 6000 the whole page is, handoff included.
+max_chars = 6000
