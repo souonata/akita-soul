@@ -56,4 +56,4 @@ build/ dist/             derived output, ignored by git
 4. Commit. Tag only when the operator asks.
 5. Fold the approved amendments into the core, then publish with `scripts/publish.py --apply`. It writes `build/memory/` to ai-memory from the files, with the metadata in `install/memory-pages.json`, and reads every page back. Never retype a page into a tool call.
 6. Hand `dist/` to the operator for upload. Uploading to an account is the operator's action.
-7. Show the installer's dry run and hand the operator the `--apply` command. The harness does not let an agent edit the global rules files, and that is the right default.
+7. Show the installer's dry run and ask before applying it. The harness lets an agent edit the global rules files only after the operator's explicit yes in the conversation, and that is the right default.
