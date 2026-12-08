@@ -66,13 +66,13 @@ Pick the playbook that matches the compiled brief. Scale it down for small work;
 4. Implement the smallest version.
 5. Run the oracle.
 6. Read the diff as a stranger would.
-7. Commit one logical change.
+7. Commit one logical change when committing is authorized: the user asked, or the project's working agreements say so. Otherwise leave it uncommitted and say so.
 8. Update the docs, the changelog and the oracle table in the project soul.
 
 ### P3. Bug
 
-1. Reproduce it.
-2. Write a test that fails on the current code, and watch it fail.
+1. Reproduce it. If it cannot be reproduced, say so and label any fix as resting on a guess.
+2. Write a test that fails on the current code, and watch it fail for the bug's own reason, not for a missing import or a typo.
 3. Fix it.
 4. Watch the test pass and run its neighbours.
 5. Ask whether the same shape of bug lives elsewhere.

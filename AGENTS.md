@@ -13,6 +13,7 @@ python3 -I scripts/build.py              # assemble build/ and dist/ from the so
 python3 -I scripts/check.py              # every check must pass before a change is done
 python3 -I scripts/check.py --online     # also fetch every link in soul/sources.md
 python3 -I install/install.py            # dry run of the always-on block (add --apply to write)
+python3 -I scripts/publish.py --agent <name>   # dry run of the ai-memory publish (add --apply)
 ```
 
 ## Layout
@@ -52,6 +53,6 @@ build/ dist/             derived output, ignored by git
 1. Edit `VERSION` and `CHANGELOG.md`.
 2. `python3 -I scripts/build.py && python3 -I scripts/check.py --online` must pass.
 3. Commit. Tag only when the operator asks.
-4. Publish `build/memory/` to ai-memory with the metadata in `install/memory-pages.json`, fold the approved amendments into the core, and reset the amendments page.
+4. Fold the approved amendments into the core, then publish with `scripts/publish.py --apply`. It writes `build/memory/` to ai-memory from the files, with the metadata in `install/memory-pages.json`, and reads every page back. Never retype a page into a tool call.
 5. Hand `dist/` to the operator for upload. Uploading to an account is the operator's action.
 6. Run the installer on this machine after showing the dry run.

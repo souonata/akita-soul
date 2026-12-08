@@ -33,6 +33,8 @@ python3 -I scripts/build.py              # assemble build/ and dist/
 python3 -I scripts/check.py              # the oracle; add --online to test every source link
 python3 -I install/install.py            # dry run of the always-on block
 python3 -I install/install.py --apply    # write it, after a backup
+python3 -I scripts/publish.py --agent claude-code           # dry run of the ai-memory publish
+python3 -I scripts/publish.py --agent claude-code --apply   # publish and read back
 ```
 
 ## Installing on another machine

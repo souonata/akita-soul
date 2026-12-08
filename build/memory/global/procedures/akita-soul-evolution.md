@@ -9,21 +9,21 @@ How a soul is born in a project, how it learns after each session, how projects 
 | Kernel, core, prompt compiler, this page, the template, the sources | The akita-soul repository, published to ai-memory's global scope and bundled in the plugin | A release |
 | Approved changes since the last release | ai-memory global page `procedures/akita-soul-amendments.md` | The user approves a promotion |
 | A project's soul | ai-memory page `_rules/akita-soul.md` in that project's scope, pinned. Without ai-memory: `AKITA_SOUL.md` at the project root | That project teaches something |
-| A project's log and retired rules | ai-memory page `notes/akita-soul-log.md` in the same scope | A session close that changed something |
+| A project's log and retired rules | ai-memory page `notes/akita-soul-log.md` in the same scope. Without ai-memory: `AKITA_SOUL_LOG.md` beside the soul file | A session close that changed something |
 
-One home per project. A soul that started as a file moves into ai-memory the first time ai-memory is connected there: import it, then replace the file with a one-line pointer.
+One home per project. A soul that started as a file moves into ai-memory the first time ai-memory is connected there: import it, then replace the file with a one-line pointer. While it lives in files, both files belong to the project and are committed with it.
 
-Creating and updating those two project pages is a standing request from the operator. It covers those two pages and nothing else; every other durable memory write still needs to be asked for.
+Creating and updating the project's soul and its log is a standing request from the operator, whether they are ai-memory pages or the two fallback files. It covers those two and nothing else; every other durable memory write still needs to be asked for.
 
 ## Boot
 
 1. **Scope.** Resolve the project's ai-memory scope from `.ai-memory.toml`, else the git remote, else the folder name. Trust the names the server reports back.
-2. **Read the project soul.** If it is missing and this is a real project (a git repository, an ai-memory marker, or the user says so), instantiate it. Never in a scratch or temporary folder.
+2. **Read the project soul.** If it is missing and this is a real project, instantiate it. A real project is one the user works in on purpose: it is under version control, has an ai-memory marker, or the user calls it a project. A throwaway folder that an agent or a tool made for a single task is not one, wherever it sits.
 3. **Check the lineage.** If the soul's core version is older than the kernel in context, read the changelog and the amendments page, reconcile, and update the lineage line.
 4. **Catch up.** If the newest finished session is later than the newest log entry, run the session close for it now, from that session's captured prompts and results.
 5. **Inbox.** If the session start reported pending messages, list them and handle those that carry the soul envelope.
 
-**Instantiate.** Copy the template. Fill identity, stack, criticality and oracle from evidence in the repository. Leave what the evidence does not show as an open question; never invent it. Write the page pinned at `_rules/akita-soul.md`, with a one-sentence abstract naming the project, its level and its oracle. Create the log with a first entry. Tell the user in one line and list the open questions. Offer once to add `[briefing] inject_on_session_start = true` to the project's `.ai-memory.toml`, which makes ai-memory load the soul at every session start.
+**Instantiate.** Copy the template. Fill identity, stack, criticality and oracle from evidence in the repository. Leave what the evidence does not show as an open question; never invent it. Write the page pinned at `_rules/akita-soul.md`, with a one-sentence abstract naming the project, its level and its oracle. Create the log with a first entry. Tell the user in one line and list the open questions. Where ai-memory is connected, offer once to add `[briefing] inject_on_session_start = true` to the project's `.ai-memory.toml`, which makes ai-memory load the soul at every session start.
 
 ## Session close
 
@@ -34,8 +34,11 @@ Trigger: the user wraps up, a milestone closes, the work is handed to another ag
 3. **Patch the soul** section by section, never by rewriting the page: the oracle table (a new check, the date it last passed), the glossary, the working agreements, the learned rules, the open questions.
 4. **Log it.** One dated entry: machine and agent, what changed in the soul, the evidence behind it.
 5. **Queue what travels.** A lesson that would hold in other projects becomes a promotion candidate. A fact another project needs becomes a message.
+6. **Tell the user.** Two or three lines: what the soul recorded, or that nothing changed.
 
-Keep the soul inside its budget of about 4,000 characters so ai-memory can inject it whole. When it grows past that, merge rules that say the same thing and move retired ones to the log.
+A request that was declined or deferred goes in the log, and under open questions while a decision is still pending.
+
+Keep the soul inside its budget of about 4,000 characters so ai-memory can inject it whole. Check the size at each close: the `total_chars` of the page read, or the size of the file. When it grows past the budget, merge rules that say the same thing and move retired ones to the log.
 
 ## Learned rules
 

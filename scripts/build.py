@@ -77,7 +77,6 @@ def assemble_plugin(harness: str) -> Path:
     refs = out / "skills" / "akita-soul" / "references"
     for src, name in REFERENCES.items():
         emit(ROOT / src, refs / name)
-    emit(ROOT / "soul/kernel.md", refs / "kernel.md")
     emit(ROOT / "install/pointer.md", refs / "pointer.md")
     emit(ROOT / "README.md", out / "README.md")
     if harness == "claude":

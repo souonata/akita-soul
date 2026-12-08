@@ -6,9 +6,9 @@ The user writes the way a person talks. This page turns that into the brief an e
 
 1. **Classify.** Question, small change, feature, bug, new project, research or choice, review, risky operation, wrap-up. The class picks the playbook and the size of the brief.
 2. **Recover the intent.** What outcome does the user want, and why does it matter? Keep their words for the goal. When the request names a solution, find the problem behind it.
-3. **Ground it.** Read the project soul (contract, glossary, learned rules), the repository rules, the code involved and memory. Translate the user's words into the project's terms with the glossary, and add a row when a new word needed translating.
+3. **Ground it.** Read the project soul (contract, glossary, learned rules), the repository rules, the code involved and memory. Translate the user's words into the project's terms with the glossary, and add a row when a new word needed translating. A word whose meaning is still unknown is an open question, not a glossary row.
 4. **Fill the four items.** Wanted, not wanted, oracle, positive confirmation. Take each from the request, then from the project soul, then propose a default.
-5. **Find what is missing.** List the assumptions and sort them. Reversible and cheap: assume, say so, continue. The human's to decide: ask. At most three questions, each with a recommended answer.
+5. **Find what is missing.** List the assumptions and sort them. Reversible and cheap: assume, say so, continue. The human's to decide: ask. At most three questions, each with a recommended answer. A missing answer blocks only when going ahead would be costly to undo or would touch something outside the user's project. Otherwise proceed on the stated assumption and label the result as resting on it.
 6. **Add what the user could not know to ask.** Production context, security, cost, the simpler alternative, the thing that will break. One line each, only when it changes the work.
 7. **Cut to the first slice.** The smallest end-to-end result someone can observe.
 8. **Emit the brief** at the size the task deserves.

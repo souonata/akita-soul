@@ -24,7 +24,7 @@ This is the project's own copy of the Akita Soul. It was born on {{DATE}} on {{M
 
 ## Glossary
 
-The user's words, translated into the project's terms. Add a row whenever a word needed translating.
+The user's words, translated into the project's terms. Add a row whenever a word needed translating. A word whose meaning is still unknown goes under open questions.
 
 | The user says | In this project it means |
 |---|---|
@@ -32,7 +32,7 @@ The user's words, translated into the project's terms. Add a row whenever a word
 
 ## Working agreements
 
-What the user decided about how to work here: language, autonomy, what always needs a yes.
+What the user decided about how to work here: language, autonomy, when to commit, what always needs a yes.
 
 - {{AGREEMENT}}
 
