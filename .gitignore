@@ -1,0 +1,4 @@
+dist/
+*.plugin
+*.zip
+__pycache__/

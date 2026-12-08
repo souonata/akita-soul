@@ -1,0 +1,21 @@
+{
+  "interface": {
+    "displayName": "Akita Soul",
+    "shortDescription": "Turn loose requests into tested deliveries, and learn per project",
+    "category": "Productivity",
+    "defaultPrompt": [
+      "Use Akita Soul to boot this project's soul and turn my request into the next testable brief."
+    ],
+    "longDescription": "A working method distilled from Fabio Akita's public teaching: always-on axioms, a prompt compiler that turns loose requests into expert briefs, playbooks, and a per-project soul that learns after each session.",
+    "developerName": "Workspace upload",
+    "capabilities": []
+  },
+  "name": "akita-project-manager",
+  "version": "@VERSION@",
+  "description": "A working method distilled from Fabio Akita's public teaching: always-on axioms, a prompt compiler that turns loose requests into expert briefs, playbooks, and a per-project soul that learns after each session.",
+  "author": {
+    "name": "Workspace upload"
+  },
+  "keywords": [],
+  "skills": "./skills"
+}

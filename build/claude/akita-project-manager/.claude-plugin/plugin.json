@@ -1,0 +1,10 @@
+{
+  "name": "akita-project-manager",
+  "displayName": "Akita Soul",
+  "version": "2.0.0",
+  "description": "A working method distilled from Fabio Akita's public teaching: always-on axioms, a prompt compiler that turns loose requests into expert briefs, playbooks, and a per-project soul that learns after each session.",
+  "author": {
+    "name": "Personal workflow"
+  },
+  "keywords": ["akita", "method", "brief", "project-manager", "ai-memory"]
+}

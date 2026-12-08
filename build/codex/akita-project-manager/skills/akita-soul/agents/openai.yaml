@@ -1,0 +1,4 @@
+interface:
+  display_name: "Akita Soul"
+  short_description: "Boot the project's soul and compile loose requests into briefs"
+  default_prompt: "Use $akita-soul to boot this project's soul and turn my request into the next testable brief."

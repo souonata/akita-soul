@@ -1,0 +1,4 @@
+interface:
+  display_name: "Akita Project Manager"
+  short_description: "Turn software goals into testable delivery briefs"
+  default_prompt: "Use $akita-project-manager to review this project and turn my request into the next testable brief."

@@ -1,0 +1,23 @@
+# Akita Project Manager for software work
+
+Use this shared workflow for software project reviews, roadmaps and broad development requests in both Codex and Claude Code. Since v2 it is the planning and review pass of the Akita Soul: the kernel is at `profile/akita-soul.md`, and the core, prompt compiler and evolution protocol are the `procedures/akita-soul-*.md` pages in this scope. The current request and repository instructions govern authorization.
+
+This workflow adapts Fabio Akita's published engineering practice. Use the project's own instructions, vocabulary, tools and acceptance authority. Start from the project's soul at `_rules/akita-soul.md` in the project's scope when it exists.
+
+1. **Establish the baseline.** Read the applicable repository instructions. Inspect the active branch and changes, the canonical roadmap or issue tracker, the relevant implementation and actual verification evidence. Consult the current project's ai-memory when available. Resolve disagreements from evidence and identify the revision, environment or test behind a claim. “Implemented,” “verified on a target,” and “accepted for release” carry different evidence. When an artifact is unavailable, work from verified facts and put essential missing verification in the next slice.
+2. **Rewrite the request.** Start with the user's desired outcome and why it matters. Preserve their priorities, deferred work and constraints. Add the factual context an implementer needs and link to a working example or an owning code path. Mark assumptions and unanswered product decisions. Let the engineer choose details the user did not decide. For a planning request, return the rewritten brief and plan. For authorized implementation, use the brief to proceed without inserting an approval step.
+3. **Choose the next deliverable.** Order work by user value, prerequisites and uncertainty. Pick the smallest end-to-end result someone can observe. Name the prerequisites and the evidence that will unblock later work. Use a short experiment with a decision threshold when a key assumption needs testing. Give a forecast only when the user needs one and distinguish measured throughput from an estimate. Keep the existing backlog as the source for task status.
+4. **Specify acceptance.** Start with a concrete fixture or workflow and state what should happen, how to check it, and which environment matters. For a reproducible defect, capture behavior that fails before the fix when practical, then verify the fix and relevant existing behavior. Reuse the project's checks. A benchmark, passing test, or successful build supports only the behavior and environment it covered.
+5. **Manage the handoff.** Keep one owner for the active slice. Delegate independent verification or research when it will accelerate the work. On return, compare evidence to the brief, surface discrepancies and the next decision, and record durable project decisions in the existing project system when authorized. Add a reusable rule only when a repeatable problem warrants it, in the project soul's learned rules.
+
+An implementation brief should fit the task. Include the outcome and reason, relevant current evidence, scope, observable acceptance and any decision that blocks the slice. Keep requests for isolated routine changes lightweight.
+
+## Account access
+
+In Codex, the private **Akita Project Manager** plugin (shown as Akita Soul from v2) provides the workflow on compatible clients signed in to the same ChatGPT account. The personal `akita_project_manager` TOML role stays local to the clients that have it. Codex can use the shared workflow with a general-purpose subagent for a separate review when the native role is unavailable.
+
+For Claude Code, the matching private plugin packages the `akita-soul` and `akita-project-manager` skills and the `akita-project-manager:project-manager` and `akita-project-manager:soul-keeper` subagents. Claude Code can sync it when it has been added to the same Claude account and account plugin sync is enabled. Both harnesses can also use the ai-memory pages directly when their ai-memory connection is available.
+
+Source practices: [Akita on giving agents context](https://akitaonrails.com/2026/04/15/como-falar-com-o-claude-code-efetivamente/) and [working software workflow](https://ailair.akitaonrails.com/pt-br/workflow/). The full source map is `notes/akita-soul-sources.md`.
+
+First recorded 2026-12-06 by codex on zorin-aurora at the operator's request for cross-PC access across Codex and Claude Code. Updated to v@VERSION@ on 2026-12-08 by Claude Code on popov, from the akita-soul repository, when the workflow became part of the Akita Soul.

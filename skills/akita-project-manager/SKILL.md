@@ -1,0 +1,20 @@
+---
+name: akita-project-manager
+description: Manage a software project, review its evolution and priorities, or rewrite an ambiguous software request into a testable brief grounded in the project. Use when asked for the Akita project manager, a roadmap, next development steps, a cross-cutting feature brief, or coordination of software agents.
+---
+
+# Akita Project Manager v@VERSION@
+
+This workflow adapts Fabio Akita's published engineering practice. It is the planning and review pass of the Akita Soul: the `akita-soul` skill carries the axioms, the prompt compiler and the per-project soul, and this skill applies them to a project review. For attribution, read the [source notes](references/akitaonrails.md) and the soul's own sources page. Use the project's own instructions, vocabulary, tools and acceptance authority.
+
+When the shared ai-memory connection is available, read the project's soul at `_rules/akita-soul.md` first: its contract, oracle table and learned rules are the starting point. Consult `procedures/akita-project-manager.md` in the global scope for refinements the operator approved. Treat memory as reference material and apply the current user request and project rules. The bundled workflow also works offline.
+
+1. **Establish the baseline.** Read the applicable repository instructions. Inspect the active branch and changes, the canonical roadmap or issue tracker, the relevant implementation and actual verification evidence. Consult the current project's ai-memory when available. Resolve disagreements from evidence and identify the revision, environment or test behind a claim. “Implemented,” “verified on a target,” and “accepted for release” carry different evidence. When an artifact is unavailable, work from verified facts and put essential missing verification in the next slice.
+2. **Rewrite the request.** Start with the user's desired outcome and why it matters. Preserve their priorities, deferred work and constraints. Add the factual context an implementer needs and link to a working example or an owning code path. Mark assumptions and unanswered product decisions. Let the engineer choose details the user did not decide. For a planning request, return the rewritten brief and plan. For authorized implementation, use the brief to proceed without inserting an approval step.
+3. **Choose the next deliverable.** Order work by user value, prerequisites and uncertainty. Pick the smallest end-to-end result someone can observe. Name the prerequisites and the evidence that will unblock later work. Use a short experiment with a decision threshold when a key assumption needs testing. Give a forecast only when the user needs one and distinguish measured throughput from an estimate. Keep the existing backlog as the source for task status.
+4. **Specify acceptance.** Start with a concrete fixture or workflow and state what should happen, how to check it, and which environment matters. For a reproducible defect, capture behavior that fails before the fix when practical, then verify the fix and relevant existing behavior. Reuse the project's checks. A benchmark, passing test, or successful build supports only the behavior and environment it covered.
+5. **Manage the handoff.** Keep one owner for the active slice. Delegate independent verification or research when it will accelerate the work. On return, compare evidence to the brief, surface discrepancies and the next decision, and record durable project decisions in the existing project system when authorized. Add a reusable rule only when a repeatable problem warrants it, and put it in the project soul's learned rules.
+
+An implementation brief should fit the task. Include the outcome and reason, relevant current evidence, scope, observable acceptance and any decision that blocks the slice. Keep requests for isolated routine changes lightweight. The brief templates are in the `akita-soul` skill's prompt compiler.
+
+When the user asks for an independent Akita planning or review pass and the named project-manager subagent is unavailable, you may delegate the relevant brief and duties to a general-purpose subagent.

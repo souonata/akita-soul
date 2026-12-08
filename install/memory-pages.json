@@ -1,0 +1,85 @@
+{
+  "note": "Pages published to ai-memory by a release. scope 'profile' puts the page under profile/ and its abstract (240 bytes at most) into every project's session-start digest. scope 'global' is the reserved cross-project scope, read with scope: \"global\".",
+  "pages": [
+    {
+      "file": "soul/kernel.md",
+      "scope": "profile",
+      "path": "akita-soul.md",
+      "kind": "rule",
+      "tier": "procedural",
+      "pinned": true,
+      "tags": ["akita-soul", "kernel"],
+      "abstract": "Akita Soul: before non-trivial work, read this page (13 axioms) and the project's `_rules/akita-soul.md`; if a real project has none, create it from global `procedures/akita-soul-project-template.md`. At close, record what was learned."
+    },
+    {
+      "file": "soul/core.md",
+      "scope": "global",
+      "path": "procedures/akita-soul-core.md",
+      "kind": "procedure",
+      "tier": "procedural",
+      "pinned": true,
+      "tags": ["akita-soul", "core"],
+      "abstract": "Akita Soul core: conduct rules tagged by axiom, the N1 to N3 criticality scale, playbooks P1 to P9 (new project, feature slice, bug, hard problem, choosing a tool, review, destructive change, release, cleanup) and the definition of done."
+    },
+    {
+      "file": "soul/prompt-compiler.md",
+      "scope": "global",
+      "path": "procedures/akita-soul-prompt-compiler.md",
+      "kind": "procedure",
+      "tier": "procedural",
+      "pinned": true,
+      "tags": ["akita-soul", "prompt-compiler"],
+      "abstract": "Akita Soul prompt compiler: the ten-step pipeline that turns a loose, non-expert request into an expert brief, the brief templates (working, bug, research, subagent, review, risky operation), the rules for speaking to a non-expert, and two worked examples."
+    },
+    {
+      "file": "soul/evolution.md",
+      "scope": "global",
+      "path": "procedures/akita-soul-evolution.md",
+      "kind": "procedure",
+      "tier": "procedural",
+      "pinned": true,
+      "tags": ["akita-soul", "evolution"],
+      "abstract": "Akita Soul evolution protocol: where each piece lives, the boot steps, how to instantiate a project soul, the session close, the four conditions for a learned rule, promotion through the user, the message envelope between project souls, and the upgrade path."
+    },
+    {
+      "file": "template/project-soul.md",
+      "scope": "global",
+      "path": "procedures/akita-soul-project-template.md",
+      "kind": "procedure",
+      "tier": "procedural",
+      "pinned": true,
+      "tags": ["akita-soul", "template"],
+      "abstract": "Template for a project's own Akita Soul: identity, four-item contract, oracle table, glossary, working agreements, learned rules, open questions and lineage. Copy it to `_rules/akita-soul.md` in the project's scope and fill the {{PLACEHOLDERS}} from repository evidence."
+    },
+    {
+      "file": "soul/sources.md",
+      "scope": "global",
+      "path": "notes/akita-soul-sources.md",
+      "kind": "reference",
+      "tier": "semantic",
+      "pinned": true,
+      "tags": ["akita-soul", "sources"],
+      "abstract": "Where each Akita Soul axiom and playbook comes from in Fabio Akita's blog, podcast transcripts and repositories, with links, the positions he changed, what is this operator's own adaptation, and what has not been read yet."
+    },
+    {
+      "file": "install/pages/amendments.md",
+      "scope": "global",
+      "path": "procedures/akita-soul-amendments.md",
+      "kind": "procedure",
+      "tier": "procedural",
+      "pinned": true,
+      "tags": ["akita-soul", "amendments"],
+      "abstract": "Changes to the Akita Soul core that the operator approved since the last release. Read it together with the core. Each entry has its date, project of origin and evidence."
+    },
+    {
+      "file": "install/pages/akita-project-manager.md",
+      "scope": "global",
+      "path": "procedures/akita-project-manager.md",
+      "kind": "procedure",
+      "tier": "semantic",
+      "pinned": false,
+      "tags": ["akita-soul", "project-manager"],
+      "abstract": "Akita Project Manager: the five-step planning and review pass of the Akita Soul (baseline, rewrite the request, choose the next deliverable, specify acceptance, manage the handoff), shared by Codex and Claude Code."
+    }
+  ]
+}
