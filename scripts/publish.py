@@ -151,6 +151,15 @@ def main() -> int:
             else:
                 args["expected_page_id"] = page_id
             ok, payload = mcp.tool("memory_write_page", args)
+            if not ok and page["scope"] == "profile" and "profile is off" in str(payload):
+                # A multi-user server keeps the cross-project profile off by default.
+                # That is the server owner's setting, so it is not changed from here:
+                # the page goes to the global scope under the same stored path, where
+                # it is readable but contributes no line to the session-start digest.
+                print(f"note    {label}: the profile is off on this server; storing it as a "
+                      f"global page instead (no session-start digest line)")
+                args.update({"scope": "global", "path": stored_path(page)})
+                ok, payload = mcp.tool("memory_write_page", args)
             if not ok:
                 print(f"FAIL    {label}: {payload}")
                 failures += 1
