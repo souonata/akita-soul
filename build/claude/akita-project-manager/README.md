@@ -48,3 +48,4 @@ python3 -I scripts/publish.py --agent claude-code --apply   # publish and read b
 - The English blog posts are machine translations, and most of Akita's numbers are self-reported from solo projects. `soul/sources.md` lists what was read, what was not, and where he changed his mind.
 - Automatic learning depends on the agent running the session close. ai-memory without an LLM provider does not edit the soul by itself.
 - ai-memory injects a project's soul at session start only when that project's `.ai-memory.toml` sets `[briefing] inject_on_session_start = true`. Otherwise the agent reads it during boot.
+- The one-line reminder in every project's session start needs ai-memory's cross-project profile, which a multi-user server keeps off by default. With it off, `scripts/publish.py` stores the kernel as a plain global page, and the kernel reaches sessions through the global rules files and the plugin only.

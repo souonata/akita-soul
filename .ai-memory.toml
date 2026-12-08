@@ -1,0 +1,8 @@
+# ai-memory project marker.
+# Names this project's memory scope, and asks ai-memory to load the project's
+# pinned pages (its Akita Soul, `_rules/akita-soul.md`) at every session start.
+workspace = "default"
+project = "akita-soul"
+
+[briefing]
+inject_on_session_start = "true"
