@@ -40,6 +40,7 @@ python3 -I scripts/publish.py --agent claude-code --apply   # publish and read b
 ## Installing on another machine
 
 1. Upload `dist/akita-project-manager.plugin` to the Claude account (it replaces v1.0.1) and `dist/akita-project-manager-codex-<version>.zip` to the Codex account. Plugin sync then delivers it to every signed-in machine.
+   Or, in Claude Code without the account upload: `claude plugin marketplace add souonata/akita-soul`, then `claude plugin install akita-project-manager@akita-soul`. The marketplace serves the committed `build/claude` tree, so push a rebuilt `build/` before running `claude plugin update`.
 2. On each machine, ask the agent to "install the Akita Soul always-on block". The `akita-soul` skill carries the block and the steps. Or clone this repository there and run the installer.
 3. The ai-memory pages are shared by the server, so they need no per-machine step.
 

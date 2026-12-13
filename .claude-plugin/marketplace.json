@@ -1,0 +1,12 @@
+{
+  "name": "akita-soul",
+  "owner": { "name": "Personal workflow" },
+  "description": "Local marketplace for the Akita Soul plugin, served from build/claude after scripts/build.py.",
+  "plugins": [
+    {
+      "name": "akita-project-manager",
+      "source": "./build/claude/akita-project-manager",
+      "description": "Akita Soul: always-on axioms, prompt compiler, playbooks and a per-project soul."
+    }
+  ]
+}

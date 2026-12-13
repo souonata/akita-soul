@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### Added
+
+- `.claude-plugin/marketplace.json` at the repository root, so Claude Code can install the plugin straight from this repository without uploading it to an account. Migration: run `claude plugin marketplace add souonata/akita-soul` and `claude plugin install akita-project-manager@akita-soul`. Verify with `claude plugin list`, which shows version 2.0.0 enabled. After a release is pushed, `claude plugin update akita-project-manager@akita-soul` picks it up.
+
 ## [2.0.0] - 2026-12-08
 
 The Akita Project Manager becomes the Akita Soul. The plugin keeps its name, `akita-project-manager`, so it upgrades in place.
